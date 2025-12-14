@@ -15,7 +15,7 @@ import {
 } from '@/components/ui/sidebar'
 import { Outlet } from 'react-router'
 
-export function HomeLayout() {
+export function NavigationLayout() {
   return (
     <SidebarProvider>
       <AppSidebar />
