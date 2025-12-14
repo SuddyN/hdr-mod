@@ -1,12 +1,15 @@
 import { Routes, Route } from 'react-router'
-import Home from './pages/Home'
-import NotFound from './pages/NotFound'
+import { HomeLayout } from './pages/layout.tsx'
+import { Home } from './pages/Home.tsx'
+import { NotFound } from './pages/NotFound'
 
 function App() {
   return (
     <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="*" element={<NotFound />} />
+      <Route element={<HomeLayout />}>
+        <Route path="/" element={<Home />} />
+        <Route path="*" element={<NotFound />} />
+      </Route>
     </Routes>
   )
 }
