@@ -1,4 +1,4 @@
-import { AppSidebar } from "@/components/app-sidebar";
+import { AppSidebar } from '@/components/app-sidebar'
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -6,14 +6,14 @@ import {
   BreadcrumbList,
   BreadcrumbPage,
   BreadcrumbSeparator,
-} from "@/components/ui/breadcrumb";
-import { Separator } from "@/components/ui/separator";
+} from '@/components/ui/breadcrumb'
+import { Separator } from '@/components/ui/separator'
 import {
   SidebarInset,
   SidebarProvider,
   SidebarTrigger,
-} from "@/components/ui/sidebar";
-import { Outlet } from "react-router";
+} from '@/components/ui/sidebar'
+import { Outlet } from 'react-router'
 
 export function HomeLayout() {
   return (
@@ -43,5 +43,5 @@ export function HomeLayout() {
         <Outlet />
       </SidebarInset>
     </SidebarProvider>
-  );
+  )
 }
